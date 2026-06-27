@@ -12,12 +12,26 @@ from .providers import (
     search_princess,
 )
 
+import os
+
 logger = logging.getLogger(__name__)
 
 async def parse_query(state: GraphState) -> dict[str, Any]:
     """Parse the natural language query into search parameters."""
     Actor.log.info("Parsing query: %s", state['query'])
     
+    if not os.environ.get("OPENAI_API_KEY"):
+        Actor.log.warning("OPENAI_API_KEY not set. Using mocked parsed parameters.")
+        mock_result = SearchParameters(
+            start_date="2026-07-01",
+            end_date="2026-07-31",
+            duration_min=7,
+            duration_max=9,
+            destination="Alaska",
+            departure_port="Seattle"
+        )
+        return {"parsed_params": mock_result}
+
     # We retrieve the model name from the actor's global state if needed, but for simplicity
     # we can instantiate ChatOpenAI here. We should use the model passed in by user.
     # In a real setup, we might pass the model instance in the state or closure.
