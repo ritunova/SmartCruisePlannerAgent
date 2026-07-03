@@ -1,0 +1,408 @@
+[
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Perfect Day CocoCay, Bahamas → Cozumel, Mexico → George Town, Grand Cayman → Nassau, Bahamas → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Perfect Day CocoCay, Bahamas",
+      "Cozumel, Mexico",
+      "George Town, Grand Cayman",
+      "Nassau, Bahamas",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Perfect Day CocoCay, Bahamas → Cozumel, Mexico → George Town, Grand Cayman → Nassau, Bahamas → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Perfect Day CocoCay, Bahamas",
+      "Cozumel, Mexico",
+      "George Town, Grand Cayman",
+      "Nassau, Bahamas",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → George Town, Grand Cayman → Cozumel, Mexico → Bimini, Bahamas → Nassau, Bahamas → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "George Town, Grand Cayman",
+      "Cozumel, Mexico",
+      "Bimini, Bahamas",
+      "Nassau, Bahamas",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → George Town, Grand Cayman → Cozumel, Mexico → Bimini, Bahamas → Nassau, Bahamas → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "George Town, Grand Cayman",
+      "Cozumel, Mexico",
+      "Bimini, Bahamas",
+      "Nassau, Bahamas",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Puerto Plata, Dominican Republic → Tortola, BVI → Philipsburg, St. Maarten → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Puerto Plata, Dominican Republic",
+      "Tortola, BVI",
+      "Philipsburg, St. Maarten",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Puerto Plata, Dominican Republic → Tortola, BVI → Philipsburg, St. Maarten → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Puerto Plata, Dominican Republic",
+      "Tortola, BVI",
+      "Philipsburg, St. Maarten",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Nassau, Bahamas → George Town, Grand Cayman → Cozumel, Mexico → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Nassau, Bahamas",
+      "George Town, Grand Cayman",
+      "Cozumel, Mexico",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Nassau, Bahamas → George Town, Grand Cayman → Cozumel, Mexico → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Nassau, Bahamas",
+      "George Town, Grand Cayman",
+      "Cozumel, Mexico",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Puerto Plata, Dominican Republic → Tortola, BVI → Basseterre, St Kitts & Nevis → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Puerto Plata, Dominican Republic",
+      "Tortola, BVI",
+      "Basseterre, St Kitts & Nevis",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Puerto Plata, Dominican Republic → Tortola, BVI → Basseterre, St Kitts & Nevis → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Puerto Plata, Dominican Republic",
+      "Tortola, BVI",
+      "Basseterre, St Kitts & Nevis",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Philipsburg, St. Maarten → Charlotte Amalie, St. Thomas → Puerto Plata, Dominican Republic → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Philipsburg, St. Maarten",
+      "Charlotte Amalie, St. Thomas",
+      "Puerto Plata, Dominican Republic",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Philipsburg, St. Maarten → Charlotte Amalie, St. Thomas → Puerto Plata, Dominican Republic → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Philipsburg, St. Maarten",
+      "Charlotte Amalie, St. Thomas",
+      "Puerto Plata, Dominican Republic",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Nassau, Bahamas → Charlotte Amalie, St. Thomas → St. Johns, Antigua → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Nassau, Bahamas",
+      "Charlotte Amalie, St. Thomas",
+      "St. Johns, Antigua",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Nassau, Bahamas → Charlotte Amalie, St. Thomas → St. Johns, Antigua → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Nassau, Bahamas",
+      "Charlotte Amalie, St. Thomas",
+      "St. Johns, Antigua",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Nassau, Bahamas → George Town, Grand Cayman → Cozumel, Mexico → Costa Maya, Mexico → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Nassau, Bahamas",
+      "George Town, Grand Cayman",
+      "Cozumel, Mexico",
+      "Costa Maya, Mexico",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Nassau, Bahamas → George Town, Grand Cayman → Cozumel, Mexico → Costa Maya, Mexico → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Nassau, Bahamas",
+      "George Town, Grand Cayman",
+      "Cozumel, Mexico",
+      "Costa Maya, Mexico",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY XCEL",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Basseterre, St Kitts & Nevis → San Juan, Puerto Rico → Perfect Day CocoCay, Bahamas → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Basseterre, St Kitts & Nevis",
+      "San Juan, Puerto Rico",
+      "Perfect Day CocoCay, Bahamas",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Basseterre, St Kitts & Nevis → San Juan, Puerto Rico → Perfect Day CocoCay, Bahamas → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Basseterre, St Kitts & Nevis",
+      "San Juan, Puerto Rico",
+      "Perfect Day CocoCay, Bahamas",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Oranjestad, Aruba → Willemstad, Curacao → Kralendijk, Bonaire → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Oranjestad, Aruba",
+      "Willemstad, Curacao",
+      "Kralendijk, Bonaire",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "Miami, Florida",
+    "arrival_port": "Miami, Florida",
+    "all_ports": "Miami, Florida → Oranjestad, Aruba → Willemstad, Curacao → Kralendijk, Bonaire → Miami, Florida",
+    "_raw_ports": [
+      "Miami, Florida",
+      "Oranjestad, Aruba",
+      "Willemstad, Curacao",
+      "Kralendijk, Bonaire",
+      "Miami, Florida"
+    ]
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  },
+  {
+    "ship": "CELEBRITY BEYOND",
+    "departure_port": "N/A",
+    "arrival_port": "N/A",
+    "all_ports": "N/A",
+    "_raw_ports": []
+  }
+]
